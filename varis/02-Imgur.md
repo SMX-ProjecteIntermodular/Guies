@@ -9,7 +9,7 @@ Tot i que GitHub permet pujar imatges directament als repositoris, és recomanab
 [Imgur](https://imgur.com/) és un servei gratuït d'allotjament d'imatges que permet pujar i compartir imatges fàcilment. És molt utilitzat per la seva simplicitat i rapidesa, i ofereix una URL directa per a cada imatge, la qual podeu utilitzar per inserir-la en documents, pàgines web o repositoris.
 
 <figure>
-  <img src="https://i.imgur.com/SVPzJT0.png" alt="Imgur" width="600">
+  <img src="https://i.imgur.com/ZmKdibE.png" alt="Imgur" width="600">
   <figcaption>Figura 1: Interfície d'Imgur</figcaption>
 </figure>
 
@@ -53,7 +53,7 @@ El procediment és el següent:
       <figcaption>Figura 4: Compartir imatge a Imgur</figcaption>
     </figure>
 
-2. D'aquests enllaç, cal quedar-se únicament amb el codi de la imatge, per exemple de l'enllaç `https://imgur.com/L1u84Zs` cal quedar-se únicament amb `L1u84Zs`. Aquest codi és el que ens permetrà inserir la imatge en el nostre repositori.
+2. D'aquests enllaç, cal quedar-se únicament amb el codi de la imatge, per exemple de l'enllaç `https://imgur.com/L1u84Zs` o bé `https://imgur.com/gallery/usant-imgur-taxpvRD#L1u84Zs` (segons el post tingui una galeria),cal quedar-se únicament amb `L1u84Zs`. Aquest codi és el que ens permetrà inserir la imatge en el nostre repositori.
 
 3. Per inserir la imatge en un fitxer Markdown, utilitzeu la següent sintaxi:
 

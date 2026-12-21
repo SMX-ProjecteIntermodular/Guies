@@ -29,3 +29,5 @@ Guies de suport pel mòdul Projecte Intermodular del cicle formatiu de Sistemes 
 ## Guies diverses
 
 - [Guia 1. Registre Figma Educació](varis/01-FigmaEducation.md)
+
+- [Guia 2. Usar Imgur per a la publicació d'imatges als vostres repositoris](varis/02-Imgur.md)
